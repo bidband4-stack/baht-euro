@@ -1,6 +1,7 @@
 {
-  "name": "Convertisseur Baht ⇄ Euro",
-  "short_name": "Baht €",
+  "name": "Thaïlande pratique",
+  "short_name": "Thaïlande",
+  "description": "Change baht-euro, tuk-tuks, hôtels et transports, hors ligne.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
